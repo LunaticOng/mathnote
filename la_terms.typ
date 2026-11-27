@@ -169,6 +169,8 @@ $A_i equiv product_(j = 1 \ j != i)^k (A-lambda_j I)/(lambda_i - lambda_j)$
 
 = Cramer's rule
 
+= Cayley-Hamilton Theorem
+
 = Gershgorin's Disk Theorem
 
 = Hadamard's Theorem

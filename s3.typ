@@ -107,6 +107,16 @@ $R_(x y)(t) = x(t) convolve y^*(-t)$
 $R_(x x)(-tau) = R_(x x)(tau)$ \
 $R_(x x)(0) >= |R_(x x)(tau)|$
 
+=== Common pairs of autocorrelation (random process)
+
+#table(
+  columns: (auto, auto),
+  table.header([$X(t)$], [$R_X (tau)$]),
+  [$X(t) cos(2 pi f_c t + theta)$], [$1/2 R_X (tau) cos(2 pi f_c tau)$],
+  [$X(t) sin(2 pi f_c t + theta)$], [$1/2 R_X (tau) cos(2 pi f_c tau)$],
+  [$sum_(k=-oo)^(oo) a_k p(t - k T - Delta)$], [$1/T sum_(m=-oo)^(oo) R_a (m) R_p (tau - m T)$]
+)
+
 = Continuous Time Fourier Series
 
 == Trigonometric Form
@@ -140,6 +150,7 @@ $c_n = 1/T integral_T x(t) exp((-j 2 pi n t)/T)$
   [Frequency Shifting], [$e^(j M omega_0 t) x(t)$], [$a_(k - M)$],
   [Conjugation], [$x^*(t)$], [$a_(-k)^*$],
   [Time Reversal], [$x(-t)$], [$a_(-k)$],
+  [Conj + Time Rev], [$x^*(-t)$], [$a^*_k$],
   [Time Scaling ($a > 0$)], [$x(a t)$ \ (Period $T_0 / a$)], [$a_k$ (Frequencies scale $k a omega_0$)],
   [Periodic Convolution], [$(x convolve y)(t)$], [$T_0 a_k b_k$],
   [Multiplication], [$x(t) y(t)$], [$(a convolve b)_k$],
@@ -263,7 +274,8 @@ $"and" E{|abs(F(n_(2T) (t)))|^2} = integral_(-T)^T integral_(-T)^T R_n (t-sigma)
   [$exp(-a abs(t))$], [$(2a)/(a^2 + (2pi f)^2)$],
   $exp(-a t^2)$, $sqrt(pi/a) exp(- pi^2/a f^2)$,
   $Pi(t/T)$, $T sinc(f T)$,
-  $T r i(t/T)$, $T sinc^2(f T)$,
+  $Lambda(t/T)$, $T sinc^2(f T)$,
+  [$1/T sum_(m=-oo)^(oo) R_a (m) R_p (t - m T)$], [$(|P(f)|^2)/T sum_(m = -oo)^(oo) R_a (m) \ exp(-j 2pi f (m T))$]
 )
 
 = Sampling Theorem

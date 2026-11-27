@@ -44,10 +44,11 @@
 #table(
  columns: (auto, auto, auto, auto),
  [], [$B_T$], [Power efficiency], [FOM],
- [AM], [], [], [1],
- [DSB/SSB], [], [], [1],
+ [AM], [$2W$], [$(k_a^2 P_M)/(1+k_a^2 P_M)$], [1],
+ [DSB], [$2W$], [], [1],
+ [SSB], [$W$], [], [1],
  [VSB], [], [], [1],
- [FM], [], [], [],
+ [FM], [rules above], [], [],
  [PM], [], [], [],
 )
 
